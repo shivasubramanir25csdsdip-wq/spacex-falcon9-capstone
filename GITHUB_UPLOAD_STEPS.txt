@@ -1,0 +1,18 @@
+GITHUB UPLOAD STEPS (ANDROID OR COMPUTER)
+
+1. Open https://github.com and sign in (or create your own account).
+2. Tap the + icon and choose New repository.
+3. Repository name: spacex-falcon9-capstone
+4. Set visibility to Public (only if you are comfortable sharing it), then Create repository.
+5. Open the new empty repository and choose Add file > Upload files.
+6. Extract SpaceX_Capstone_Full_Project.zip first. Upload the CONTENTS of the SpaceX_Capstone_Project folder (data, notebooks, outputs, src, README.md, SOURCES.md, requirements.txt).
+7. Commit the upload.
+8. Copy your repository URL, which will look like https://github.com/YOUR-USERNAME/spacex-falcon9-capstone
+9. Add that URL to the presentation or paste it in the Coursera submission's GitHub URL field if one is provided.
+
+IMPORTANT:
+- Do not submit the public source repository URL as if it were your own.
+- The public repository was used as the dataset source and is credited in SOURCES.md.
+- The included 56-row dataset and model results are a reproducible educational analysis, not a claim of original SpaceX operational performance.
+- Open README.md and run_analysis.py to understand the project before presenting it.
+- If your instructor requires the full Coursera lab dataset or screenshots from your own lab environment, this package may need additional work to meet that requirement.

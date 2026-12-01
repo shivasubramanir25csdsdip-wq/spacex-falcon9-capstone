@@ -1,0 +1,1 @@
+SELECT "Booster Version Category", COUNT(*) AS launches, SUM(class) AS successful, ROUND(AVG(class)*100,1) AS success_pct FROM launches GROUP BY "Booster Version Category" ORDER BY success_pct DESC;

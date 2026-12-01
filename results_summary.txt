@@ -1,0 +1,18 @@
+DATASET: 56 launches; 24 class-1; 32 class-0; overall success fraction 0.429 (42.9%).
+SITE SUMMARY:
+ Launch Site  launches  successes  rate  mean_payload
+ CCAFS LC-40        26          7 0.269      2590.885
+CCAFS SLC-40         7          3 0.429      3516.664
+  KSC LC-39A        13         10 0.769      4376.512
+ VAFB SLC-4E        10          4 0.400      5813.800
+
+MODEL METRICS (held-out stratified 25% test set, random_state=42):
+              Model  Accuracy  Precision  Recall    F1
+Logistic Regression     0.857      0.750   1.000 0.857
+                SVM     0.857      0.750   1.000 0.857
+                KNN     0.857      1.000   0.667 0.800
+      Decision Tree     0.786      0.714   0.833 0.769
+
+Best by F1/accuracy sort: Logistic Regression
+Confusion matrix [[TN,FP],[FN,TP]]:
+[[6, 2], [0, 6]]

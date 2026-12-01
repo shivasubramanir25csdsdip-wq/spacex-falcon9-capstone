@@ -1,0 +1,1 @@
+SELECT "Launch Site", COUNT(*) AS launches, SUM(class) AS successful, ROUND(AVG(class)*100,1) AS success_pct FROM launches GROUP BY "Launch Site" ORDER BY launches DESC;

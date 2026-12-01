@@ -1,0 +1,1 @@
+SELECT "Flight Number","Launch Site","Payload Mass (kg)","Booster Version" FROM launches WHERE class=1 ORDER BY "Payload Mass (kg)" DESC LIMIT 10;

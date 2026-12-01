@@ -1,0 +1,1 @@
+SELECT class AS landing_success, COUNT(*) AS launches, ROUND(AVG("Payload Mass (kg)"),1) AS avg_payload_kg, MIN("Payload Mass (kg)") AS min_payload_kg, MAX("Payload Mass (kg)") AS max_payload_kg FROM launches GROUP BY class ORDER BY class;
